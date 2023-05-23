@@ -25,7 +25,7 @@
         id: 3,
         Brand: "DJI",
         name: "DJI Mini 3 (DJI RC)",
-        dimensions: ‎14.3 x 9.9 x 2.8 inches,
+        dimensions: ‎"14.3 x 9.9 x 2.8 inches",
         description: "Great game",
         price: 609.00,
         category: "Camera & Photo"
@@ -48,7 +48,7 @@
            id: 1, 
            user_id: 7,
            product_id: 1,
-           title: "best game 2023"
+           title: "best game 2023",
            body: "can't wait to play it",
            rating: 5
         },
@@ -56,7 +56,7 @@
            id: 1, 
            user_id: 23,
            product_id: 3,
-           title: "beware of trees"
+           title: "beware of trees",
            body: "my kid crashed it into a tree",
            rating: 1
         }
