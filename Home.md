@@ -1,1 +1,1 @@
-Welcome to the Amazon-Clone wiki!
+Welcome to the The Canal Street Goods wiki!
