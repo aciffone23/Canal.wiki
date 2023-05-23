@@ -5,7 +5,7 @@
     products: {
       1: {
         id: 1,
-        brand: Blizzard,
+        brand: "Blizzard",
         name: "Diablo IV",
         dimensions: null,
         description: "Great game",
@@ -14,7 +14,7 @@
       },
       2: {
         id: 2,
-        brand: Nintendo,
+        brand: "Nintendo",
         name: "The Legend of Zelda: Tears of the Kingdom",
         dimensions: null,
         description: "Great game",
@@ -23,7 +23,7 @@
       },
       3: {
         id: 3,
-        Brand: DJI,
+        Brand: "DJI",
         name: "DJI Mini 3 (DJI RC)",
         dimensions: ‎14.3 x 9.9 x 2.8 inches,
         description: "Great game",
