@@ -1,6 +1,6 @@
 # MVP LIST
 
-This project is an Amazon clone project, named The Canal Street Goods(TCSG).This is a web app that replicates the core features of Amazon.com. Users can register, log in, and log out on TCSG. The platform will showcase a wide variety of products, allowing users to add items to their shopping cart and proceed with the checkout process. Products will be categorized under different sections and users will have the ability to explore and purchase items. The focus of TCSG will be on providing a seamless and user-friendly shopping experience.
+This project is an Amazon clone project, named Canal.This is a web app that replicates the core features of Amazon.com. Users can register, log in, and log out on Canal. The platform will showcase a wide variety of products, allowing users to add items to their shopping cart and proceed with the checkout process. Products will be categorized under different sections and users will have the ability to explore and purchase items. The focus of Canal will be on providing a seamless and user-friendly shopping experience.
 
 ### 1. Hosting on Render(.5 days, 5/26)
 
