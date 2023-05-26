@@ -1,4 +1,4 @@
-# Welcome to the The Canal Street Goods wiki!
+# Welcome to Canal!
 
 (live-link place holder)
 
