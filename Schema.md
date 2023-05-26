@@ -30,6 +30,7 @@
 `updated_at` | datetime | not null
 + index on `user_id`
 + index on `product_id`
++ index on `[:user_id, :product_id], unique: true`
 + `belongs_to user`
 + `has_many products`
 
