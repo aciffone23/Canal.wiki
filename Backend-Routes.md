@@ -8,7 +8,7 @@
 
 ### `users`
 
-+ `POST /api/register` - `register user`
++ `POST /api/users` - `register user`
 
 ### `session`
 
