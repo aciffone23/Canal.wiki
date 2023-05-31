@@ -59,6 +59,7 @@
 `title` | text | not null
 `body` | text | not null
 `rating` | float | not null
+`count` | integer |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 + index on `user_id`
